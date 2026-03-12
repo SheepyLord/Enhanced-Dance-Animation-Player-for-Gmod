@@ -1,0 +1,98 @@
+{
+  "Your Cutest Smile": {
+    "name": "还是你的笑容最可爱 feat 泠鳶yousa",
+    "motion_sequence_name": "Your_Happy_Face_sheepylord",
+    "motion_facial_anim_name": "Your_Happy_Face_sheepylord.json",
+    "music_file_name": "sheepylord/Your_Happy_Face_sheepylord.mp3"
+  },
+  "Super Idol": {
+    "name": "热爱105度的你 feat 阿肆",
+    "motion_sequence_name": "Super_Idol_sheepylord",
+    "motion_facial_anim_name": "Super_Idol_sheepylord.json",
+    "music_file_name": "sheepylord/Super_Idol_sheepylord.mp3"
+  },
+  "Summertime": {
+    "name": "サマータイム feat cinnamons",
+    "motion_sequence_name": "Summertime_sheepylord",
+    "motion_facial_anim_name": "Summertime_sheepylord.json",
+    "music_file_name": "sheepylord/Summertime_sheepylord.mp3"
+  },
+  "Cherish Blossom": {
+    "name": "桃花朵朵開 feat 陳慶祥",
+    "motion_sequence_name": "Cherish_Blossom_sheepylord",
+    "motion_facial_anim_name": "Cherish_Blossom_sheepylord.json",
+    "music_file_name": "sheepylord/Cherish_Blossom_sheepylord.mp3"
+  },
+  "Ren'ai Circulation": {
+    "name": "恋愛サーキュレーション feat 花澤香菜",
+    "motion_sequence_name": "Renai_Circulation_sheepylord",
+    "motion_facial_anim_name": "Renai_Circulation_sheepylord.json",
+    "music_file_name": "sheepylord/Renai_Circulation_sheepylord.mp3"
+  },
+  "Skake It": {
+    "name": "SHAKE IT feat 씨스타",
+    "motion_sequence_name": "Shake_It_sheepylord",
+    "motion_facial_anim_name": "Shake_It_sheepylord.json",
+    "music_file_name": "sheepylord/Shake_It_sheepylord.mp3"
+  },
+  "Bad Bad Water": {
+    "name": "我的悲伤是水做的 feat ChiliChill",
+    "motion_sequence_name": "Bad_Bad_Water_sheepylord",
+    "motion_facial_anim_name": "Bad_Bad_Water_sheepylord.json",
+    "music_file_name": "sheepylord/Bad_Bad_Water_sheepylord.mp3"
+  },
+  "Idol": {
+    "name": "アイドル feat ヨアソビ",
+    "motion_sequence_name": "Idol_sheepylord",
+    "motion_facial_anim_name": "Idol_sheepylord.json",
+    "music_file_name": "sheepylord/Idol_sheepylord.mp3"
+  },
+  "Wish Your Wealth": {
+    "name": "恭喜发财 feat 劉德華",
+    "motion_sequence_name": "GongxiFacai_sheepylord",
+    "motion_facial_anim_name": "GongxiFacai_sheepylord.json",
+    "music_file_name": "sheepylord/GongxiFacai_sheepylord.mp3"
+  },
+  "Sorry for Being This Cute": {
+    "name": "可愛くてごめん feat 早見沙織",
+    "motion_sequence_name": "Kawaikutegomen_sheepylord",
+    "motion_facial_anim_name": "Kawaikutegomen_sheepylord.json",
+    "music_file_name": "sheepylord/Kawaikutegomen_sheepylord.mp3"
+  },
+  "Blue and White Porcelain": {
+    "name": "青花瓷 feat 周杰倫",
+    "motion_sequence_name": "Blue_and_White_Porcelain_sheepylord",
+    "motion_facial_anim_name": "Blue_and_White_Porcelain_sheepylord.json",
+    "music_file_name": "sheepylord/Blue_and_White_Porcelain_sheepylord.mp3"
+  },
+  "Sunshine Rainbow White Pony": {
+    "name": "阳光彩虹小白马 feat 大张伟",
+    "motion_sequence_name": "Sunshine_Rainbow_White_Pony_sheepylord",
+    "motion_facial_anim_name": "Sunshine_Rainbow_White_Pony_sheepylord.json",
+    "music_file_name": "sheepylord/Sunshine_Rainbow_White_Pony_sheepylord.mp3"
+  },
+  "Sunny Sunny Delight": {
+    "name": "ハレ晴レユカイ feat 涼宮春日",
+    "motion_sequence_name": "Sunny_Sunny_Delight_sheepylord",
+    "motion_facial_anim_name": "Sunny_Sunny_Delight_sheepylord.json",
+    "music_file_name": "sheepylord/Sunny_Sunny_Delight_sheepylord.mp3"
+  },
+  "Gee": {
+    "name": "Gee feat 소녀시대 / 少女時代",
+    "motion_sequence_name": "Gee_sheepylord",
+    "motion_facial_anim_name": "Gee_sheepylord.json",
+    "music_file_name": "sheepylord/Gee_sheepylord.mp3"
+  },
+  "Wo Ai Ni Shanghai Crab": {
+    "name": "我愛你上海蟹 feat カニ研究会",
+    "motion_sequence_name": "Wo_Ai_Ni_Shanghai_Crab_sheepylord",
+    "motion_facial_anim_name": "Wo_Ai_Ni_Shanghai_Crab_sheepylord.json",
+    "music_file_name": "sheepylord/Wo_Ai_Ni_Shanghai_Crab_sheepylord.mp3"
+  },
+  "My Cozy Time": {
+    "name": "愜意的事 feat 泠鳶yousa",
+    "motion_sequence_name": "My_Cozy_Time_sheepylord",
+    "motion_facial_anim_name": "My_Cozy_Time_sheepylord.json",
+    "music_file_name": "sheepylord/My_Cozy_Time_sheepylord.mp3"
+  }
+}
